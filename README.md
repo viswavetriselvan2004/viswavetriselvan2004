@@ -30,20 +30,6 @@ I believe in building software around the core principles of optimization, secur
 ![AI-Powered Solutions](https://img.shields.io/badge/⌬_AI--Powered_Solutions-312E81?style=flat-square&labelColor=4338CA)
 ![Performance Engineering](https://img.shields.io/badge/↗_Performance_Engineering-134E4A?style=flat-square&labelColor=0F766E)
 
-
----
-
-### My Projects
-
-💁‍♂️ **AI Voice Assistant**
-
-🌿 **PlantGuardian Application**
-
-🏃‍♂️ **Fitness Tracker POC**
-
-⛓️ **Block Fund**
-
-
 ---
 
 ### Connect With Me
